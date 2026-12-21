@@ -6,7 +6,7 @@ Email 42dox.tester@gmail.com with your device model, operating-system version, a
 
 **Offline play:** available maps and saved runs work offline. Purchasing, restoring and connecting a platform game account need a connection. Previously verified ownership is cached for offline play and reconciled with the store when connectivity returns.
 
-**Game accounts:** Google Play Games or Apple Game Center connection is optional through **Settings → Connect game account**. This initial release does not upload achievements or provide cloud saves. Local medals work without an account; connection failure does not prevent play.
+**Game accounts:** Google Play Games or Apple Game Center connection is optional through **Settings → Connect game account**. When connected, the game sends earned achievements and the best endless waves on the free maps to its leaderboards. It does not provide cloud saves. Local medals work without an account; connection failure does not prevent play.
 
 **Analytics:** optional and off until you choose **Allow analytics**. Change your choice in **Settings → Gameplay analytics**. If an opt-out cannot be saved, collection stops for the current session; retry saving the choice before closing the game. Withdrawing consent stops future collection but does not automatically delete previously received events. Email support for access or deletion requests. The purchase support ID is separate from the analytics ID. The game has no crash-reporting service.
 

@@ -1,6 +1,6 @@
 # Emberline Privacy Policy
 
-Last updated: 18 November 2026
+Last updated: 21 December 2026
 
 Emberline is a tower defense game for iOS and Android. There is no Emberline account or developer-operated game server.
 
@@ -36,7 +36,7 @@ Purchase and restoration requests need a connection. Verified ownership is cache
 
 ## Optional game accounts
 
-You can choose to connect Google Play Games or Apple Game Center. The platform handles authentication, and Emberline stores the platform player ID locally to remember the connection. Platform account information is handled under Google's or Apple's privacy policy. This initial release does not upload achievements, provide cloud saves or transfer purchases between stores. Local medals work without a connection.
+You can choose to connect Google Play Games or Apple Game Center. The platform handles authentication, and Emberline stores the platform player ID locally to remember the connection. Platform account information is handled under Google's or Apple's privacy policy. When you connect, Emberline sends the achievements you earn and your best endless waves on the free maps to that service, which may show them to other players under its own settings. Emberline does not provide cloud saves or transfer purchases between stores. Local medals work without a connection.
 
 ## Support emails
 
