@@ -1,6 +1,6 @@
 # Emberline Terms of Use
 
-Last updated: 18 November 2026
+Last updated: 21 December 2026
 
 These terms apply when you use Emberline, a tower defense game made by an individual developer who publishes as mendox. If you do not agree with them, do not use the game. Nothing here limits the consumer rights you have under the law of the country where you live.
 
@@ -14,7 +14,7 @@ Your progress, saved runs, medals and settings are stored on your device. Deleti
 
 ## Purchases
 
-Eight maps, all five towers and their upgrade branches, earnable powers, three loadout slots, speed controls, saves and endless play on available maps are free without usage limits. Full Campaign is a one-time purchase that permanently unlocks twelve more maps and Sunforged skins. Arctic and Neon are separate one-time cosmetic purchases. Skins do not change combat statistics. There are no ads, consumables or subscriptions.
+Eight maps, all seven towers and their upgrade branches, the Armory, earnable powers, speed controls, saves and endless play on available maps are free without usage limits. Full Campaign is a one-time purchase that permanently unlocks twelve more maps and Sunforged skins. Arctic and Neon are separate one-time cosmetic purchases. Skins do not change combat statistics. There are no ads, consumables or subscriptions.
 
 Purchases are made through the App Store or Google Play. The store shows the price and what the purchase includes before you pay, and its terms apply to the payment. A purchase is tied to your store account. Use **Settings → Restore purchases** while connected with the same store account to restore ownership on a new device. Restoring does not restore local progress or automatically transfer purchases between Apple and Android.
 
